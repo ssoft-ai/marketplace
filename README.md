@@ -37,6 +37,10 @@ Then install a plugin from it:
 | update a plugin | `claude plugin update <plugin>` |
 | remove a plugin | `claude plugin uninstall <plugin>` |
 
+Auto-update is off for this marketplace until you turn it on, as
+[Claude Code's documentation](https://code.claude.com/docs/en/discover-plugins#turn-auto-update-on-or-off-for-a-marketplace)
+shows.
+
 ## Licence
 
 [MIT](LICENSE.md).
