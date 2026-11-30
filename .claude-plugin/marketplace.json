@@ -10,16 +10,16 @@
       "name": "sdlc",
       "description": "Software development life cycle skills after the industry standards, from the life cycle as a whole down to languages and tools",
       "source": {
-        "source": "github",
-        "repo": "ssoft-ai/sdlc"
+        "source": "url",
+        "url": "https://github.com/ssoft-ai/sdlc.git"
       }
     },
     {
       "name": "skill-router",
       "description": "Finds the skills for a request among every installed skill source, including skills the session's skill list does not show",
       "source": {
-        "source": "github",
-        "repo": "ssoft-ai/skill-router",
+        "source": "url",
+        "url": "https://github.com/ssoft-ai/skill-router.git",
         "ref": "v0.3.0"
       }
     }
